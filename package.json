@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.1",
-    "linkedom": "^0.18.12",
+    "linkedom": "^0.18.15",
     "mathjax-full": "^3.2.2",
     "monocart-coverage-reports": "^3.2.1",
     "playwright": "^1.61.1"
